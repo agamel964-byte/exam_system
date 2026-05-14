@@ -1,0 +1,897 @@
+2026-05-06 00:57:19 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-06 00:57:19 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=6.0ms
+2026-05-06 00:57:19 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=3.44ms
+2026-05-06 00:57:30 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=0.0ms
+2026-05-06 00:57:31 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=0.76ms
+2026-05-06 00:58:20 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=0.0ms
+2026-05-06 00:58:21 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=110.51ms
+2026-05-06 02:25:10 | INFO     | exam_system | New user registered: admin role=RoleEnum.admin
+2026-05-06 02:25:10 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=798.92ms
+2026-05-06 02:25:32 | INFO     | exam_system | User logged in: admin
+2026-05-06 02:25:32 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=672.25ms
+2026-05-06 02:27:46 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=400 | duration=20.17ms
+2026-05-06 02:28:07 | WARNING  | exam_system | Failed login attempt for username=admin
+2026-05-06 02:28:07 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=639.99ms
+2026-05-06 02:29:15 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=400 | duration=6.08ms
+2026-05-06 02:29:21 | INFO     | exam_system | User logged in: admin
+2026-05-06 02:29:21 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=650.19ms
+2026-05-06 02:30:08 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=422 | duration=9.62ms
+2026-05-06 02:30:46 | INFO     | exam_system | REQUEST | GET /api/auth/login | status=405 | duration=0.0ms
+2026-05-06 02:32:26 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=422 | duration=8.78ms
+2026-05-06 02:32:55 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=422 | duration=0.0ms
+2026-05-06 02:41:21 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=422 | duration=6.2ms
+2026-05-06 02:47:52 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-06 02:48:18 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=0.0ms
+2026-05-06 02:48:18 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=140.57ms
+2026-05-06 02:49:57 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-06 02:50:07 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=0.0ms
+2026-05-06 02:50:07 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=2.01ms
+2026-05-06 02:52:10 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-06 02:52:18 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=1.75ms
+2026-05-06 02:52:18 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=113.51ms
+2026-05-06 02:53:44 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=400 | duration=45.27ms
+2026-05-06 02:54:31 | INFO     | exam_system | User logged in: admin
+2026-05-06 02:54:31 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=649.69ms
+2026-05-06 02:54:46 | INFO     | exam_system | User logged in: admin
+2026-05-06 02:54:46 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=640.78ms
+2026-05-06 02:57:52 | INFO     | exam_system | Exam created: 'Math Exam' by admin
+2026-05-06 02:57:52 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=33.96ms
+2026-05-06 02:58:23 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=9.67ms
+2026-05-06 02:58:25 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=7.06ms
+2026-05-06 03:00:59 | INFO     | exam_system | New user registered: string role=RoleEnum.student
+2026-05-06 03:00:59 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=667.64ms
+2026-05-06 03:01:12 | INFO     | exam_system | New user registered: student role=RoleEnum.student
+2026-05-06 03:01:12 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=667.78ms
+2026-05-06 03:01:53 | INFO     | exam_system | User logged in: student
+2026-05-06 03:01:53 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=643.22ms
+2026-05-06 03:02:27 | INFO     | exam_system | User logged in: student
+2026-05-06 03:02:27 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=640.1ms
+2026-05-06 03:06:25 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=10.54ms
+2026-05-06 03:08:08 | INFO     | exam_system | User logged in: admin
+2026-05-06 03:08:08 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=277.66ms
+2026-05-06 03:09:39 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=1.51ms
+2026-05-06 03:11:14 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=4.51ms
+2026-05-06 03:11:20 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=3.95ms
+2026-05-06 03:11:46 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=4.53ms
+2026-05-06 03:12:13 | INFO     | exam_system | User logged in: student
+2026-05-06 03:12:13 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=286.48ms
+2026-05-06 03:12:37 | WARNING  | exam_system | Unauthorized admin access attempt by student
+2026-05-06 03:12:37 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1/admin | status=403 | duration=3.51ms
+2026-05-06 03:14:28 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=8.05ms
+2026-05-06 03:14:57 | INFO     | exam_system | REQUEST | GET /api/answers/my/1 | status=200 | duration=8.59ms
+2026-05-06 03:15:53 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=5.02ms
+2026-05-06 03:18:41 | INFO     | exam_system | REQUEST | GET /api/exams/1 | status=200 | duration=4.56ms
+2026-05-06 03:19:47 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=404 | duration=8.68ms
+2026-05-06 03:20:51 | INFO     | exam_system | User logged in: admin
+2026-05-06 03:20:51 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=389.5ms
+2026-05-06 03:23:57 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=422 | duration=7.51ms
+2026-05-06 03:25:15 | INFO     | exam_system | Exam created: 'Math Exam' by admin
+2026-05-06 03:25:15 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=16.02ms
+2026-05-06 03:26:41 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=8.27ms
+2026-05-06 03:27:12 | INFO     | exam_system | Question added to exam 2 by admin
+2026-05-06 03:27:13 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=201 | duration=47.29ms
+2026-05-06 03:27:48 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=8.93ms
+2026-05-06 03:27:57 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=7.98ms
+2026-05-06 03:28:12 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=10.93ms
+2026-05-06 03:28:21 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=15.21ms
+2026-05-06 03:28:23 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=5.85ms
+2026-05-06 03:28:27 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=6.63ms
+2026-05-06 03:28:52 | INFO     | exam_system | Question added to exam 2 by admin
+2026-05-06 03:28:52 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=201 | duration=36.9ms
+2026-05-06 03:29:37 | INFO     | exam_system | User logged in: student
+2026-05-06 03:29:37 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=639.21ms
+2026-05-06 03:30:26 | INFO     | exam_system | REQUEST | GET /api/exams/2 | status=200 | duration=8.28ms
+2026-05-06 03:31:05 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=8.02ms
+2026-05-06 03:31:40 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=422 | duration=6.53ms
+2026-05-06 03:32:50 | INFO     | exam_system | Exam submitted: student=student exam=Math Exam score=5.0/10.0 passed=True
+2026-05-06 03:32:50 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=201 | duration=41.14ms
+2026-05-06 03:33:31 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=1.69ms
+2026-05-06 03:33:51 | WARNING  | exam_system | Unauthorized admin access attempt by student
+2026-05-06 03:33:51 | INFO     | exam_system | REQUEST | GET /api/results/exam/2 | status=403 | duration=9.64ms
+2026-05-06 03:34:06 | INFO     | exam_system | REQUEST | GET /api/results/2 | status=404 | duration=7.69ms
+2026-05-07 22:10:46 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-07 22:10:50 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=2.02ms
+2026-05-07 22:10:50 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=0.0ms
+2026-05-07 22:11:27 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=0.0ms
+2026-05-07 22:11:28 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=109.95ms
+2026-05-07 22:44:32 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=2.01ms
+2026-05-07 22:44:38 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-07 22:44:38 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=99.76ms
+2026-05-07 22:45:21 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=2.02ms
+2026-05-07 22:45:21 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=0.0ms
+2026-05-07 22:56:16 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-07 22:56:19 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=3.17ms
+2026-05-07 22:56:19 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=0.0ms
+2026-05-07 22:57:54 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=0.0ms
+2026-05-07 23:01:33 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=401 | duration=0.0ms
+2026-05-07 23:01:44 | INFO     | exam_system | REQUEST | GET /api/monitoring/metrics | status=401 | duration=0.0ms
+2026-05-07 23:06:39 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=401 | duration=1.01ms
+2026-05-07 23:06:44 | INFO     | exam_system | REQUEST | GET /api/monitoring/metrics | status=401 | duration=0.99ms
+2026-05-07 23:29:28 | INFO     | exam_system | New user registered: admin1 role=RoleEnum.admin
+2026-05-07 23:29:28 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=866.96ms
+2026-05-07 23:33:20 | INFO     | exam_system | REQUEST | GET /api/users/ | status=401 | duration=0.0ms
+2026-05-07 23:33:30 | INFO     | exam_system | REQUEST | GET /api/users/me | status=401 | duration=0.0ms
+2026-05-07 23:33:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=401 | duration=0.0ms
+2026-05-07 23:34:33 | INFO     | exam_system | REQUEST | GET /api/results/ | status=401 | duration=6.52ms
+2026-05-07 23:34:43 | INFO     | exam_system | REQUEST | GET /api/results/my | status=401 | duration=7.29ms
+2026-05-08 03:20:20 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-08 03:20:23 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=1.52ms
+2026-05-08 03:20:38 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=1.01ms
+2026-05-08 03:20:38 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=71.12ms
+2026-05-08 03:21:41 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=400 | duration=47.06ms
+2026-05-08 03:22:01 | INFO     | exam_system | User logged in: admin
+2026-05-08 03:22:01 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=326.78ms
+2026-05-08 03:22:13 | INFO     | exam_system | User logged in: admin
+2026-05-08 03:22:13 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=306.32ms
+2026-05-08 03:28:35 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-08 03:30:29 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-08 03:30:29 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=0.0ms
+2026-05-08 03:30:47 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=64.3ms
+2026-05-08 03:30:58 | INFO     | exam_system | REQUEST | GET /api/users/me | status=200 | duration=5.32ms
+2026-05-08 03:31:12 | INFO     | exam_system | REQUEST | GET /api/users/1 | status=200 | duration=6.52ms
+2026-05-08 03:31:27 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=51.31ms
+2026-05-08 03:31:33 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.04ms
+2026-05-08 03:31:55 | INFO     | exam_system | REQUEST | GET /api/results/1 | status=200 | duration=4.24ms
+2026-05-08 03:32:03 | INFO     | exam_system | REQUEST | GET /api/monitoring/metrics | status=200 | duration=2.74ms
+2026-05-08 03:32:12 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=4.18ms
+2026-05-08 03:32:24 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=1.0ms
+2026-05-08 03:35:39 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-08 03:35:39 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.6ms
+2026-05-08 03:35:50 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=3.37ms
+2026-05-08 03:51:28 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=2.02ms
+2026-05-13 22:16:43 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-13 22:16:44 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=0.52ms
+2026-05-13 22:16:44 | INFO     | exam_system | REQUEST | GET /favicon.ico | status=404 | duration=0.0ms
+2026-05-13 22:21:29 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-13 22:21:33 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=1.43ms
+2026-05-13 22:21:42 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=1.14ms
+2026-05-13 22:33:04 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-13 22:33:50 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=0.0ms
+2026-05-13 22:34:26 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-13 22:35:32 | INFO     | exam_system | REQUEST | OPTIONS /api/auth/register | status=200 | duration=0.0ms
+2026-05-13 22:35:32 | INFO     | exam_system | New user registered: ali role=RoleEnum.admin
+2026-05-13 22:35:32 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=250.36ms
+2026-05-13 22:35:37 | INFO     | exam_system | User logged in: ali
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=213.08ms
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.0ms
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=2.0ms
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=1.0ms
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=1.0ms
+2026-05-13 22:35:37 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.82ms
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=12.82ms
+2026-05-13 22:35:37 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.87ms
+2026-05-13 22:35:37 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.64ms
+2026-05-13 22:35:42 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:35:42 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.76ms
+2026-05-13 22:35:42 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:35:42 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.62ms
+2026-05-13 22:35:46 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:35:46 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.96ms
+2026-05-13 22:35:46 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:35:46 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.15ms
+2026-05-13 22:35:50 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=1.01ms
+2026-05-13 22:35:50 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.18ms
+2026-05-13 22:35:57 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=1.01ms
+2026-05-13 22:35:57 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=1.23ms
+2026-05-13 22:35:57 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=2.0ms
+2026-05-13 22:35:57 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=2.64ms
+2026-05-13 22:36:11 | INFO     | exam_system | User logged in: ali
+2026-05-13 22:36:11 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=208.74ms
+2026-05-13 22:36:11 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:36:11 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.06ms
+2026-05-13 22:36:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.06ms
+2026-05-13 22:36:11 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:36:11 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.6ms
+2026-05-13 22:36:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.6ms
+2026-05-13 22:36:14 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.43ms
+2026-05-13 22:36:14 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-13 22:36:14 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=5.24ms
+2026-05-13 22:36:14 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=2.05ms
+2026-05-13 22:36:26 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=0.0ms
+2026-05-13 22:36:26 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.06ms
+2026-05-13 22:36:36 | INFO     | exam_system | User logged in: ali
+2026-05-13 22:36:36 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=194.83ms
+2026-05-13 22:36:36 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:36:36 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.42ms
+2026-05-13 22:36:36 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.42ms
+2026-05-13 22:36:36 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:36:36 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.0ms
+2026-05-13 22:36:36 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.2ms
+2026-05-13 22:37:04 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.44ms
+2026-05-13 22:37:04 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=2.0ms
+2026-05-13 22:43:33 | INFO     | exam_system | User logged in: ali
+2026-05-13 22:43:33 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=193.38ms
+2026-05-13 22:43:33 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:43:33 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.64ms
+2026-05-13 22:43:33 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=12.24ms
+2026-05-13 22:43:33 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:43:33 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.51ms
+2026-05-13 22:43:33 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.81ms
+2026-05-13 22:43:34 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.14ms
+2026-05-13 22:43:34 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=0.0ms
+2026-05-13 22:43:53 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:43:53 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.19ms
+2026-05-13 22:43:53 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.96ms
+2026-05-13 22:43:53 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:43:53 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.54ms
+2026-05-13 22:43:53 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.03ms
+2026-05-13 22:44:04 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-13 22:44:04 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=200.58ms
+2026-05-13 22:44:09 | INFO     | exam_system | User logged in: ali
+2026-05-13 22:44:09 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=209.51ms
+2026-05-13 22:44:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:44:09 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.0ms
+2026-05-13 22:44:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.51ms
+2026-05-13 22:44:09 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.92ms
+2026-05-13 22:44:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:44:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.0ms
+2026-05-13 22:44:11 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:44:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.41ms
+2026-05-13 22:44:11 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:44:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.23ms
+2026-05-13 22:44:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:44:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.0ms
+2026-05-13 22:44:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-13 22:44:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.0ms
+2026-05-13 22:44:16 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/1/admin | status=200 | duration=0.0ms
+2026-05-13 22:44:16 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1/admin | status=200 | duration=4.95ms
+2026-05-13 22:44:23 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=1.98ms
+2026-05-13 22:44:23 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.9ms
+2026-05-13 22:44:26 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.04ms
+2026-05-13 22:44:26 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=2.54ms
+2026-05-13 22:44:28 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=2.9ms
+2026-05-13 22:44:28 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-14 00:33:21 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-14 00:34:37 | INFO     | exam_system | REQUEST | OPTIONS /api/auth/register | status=200 | duration=0.0ms
+2026-05-14 00:34:38 | INFO     | exam_system | New user registered: ahmed role=RoleEnum.student
+2026-05-14 00:34:38 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=427.99ms
+2026-05-14 00:34:47 | INFO     | exam_system | User logged in: ahmed
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=381.33ms
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=1.01ms
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | OPTIONS /api/results/my | status=200 | duration=0.0ms
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | OPTIONS /api/results/my | status=200 | duration=0.0ms
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=3.45ms
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=8.23ms
+2026-05-14 00:34:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=27.31ms
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=11.75ms
+2026-05-14 00:34:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:34:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.78ms
+2026-05-14 00:34:52 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=6.13ms
+2026-05-14 00:34:52 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.2ms
+2026-05-14 00:34:56 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:34:56 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.29ms
+2026-05-14 00:34:56 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:34:56 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.52ms
+2026-05-14 00:34:57 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/1 | status=200 | duration=0.0ms
+2026-05-14 00:34:57 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/1 | status=200 | duration=1.1ms
+2026-05-14 00:34:57 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=12.14ms
+2026-05-14 00:34:57 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=5.28ms
+2026-05-14 00:35:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.87ms
+2026-05-14 00:35:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.42ms
+2026-05-14 00:35:11 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/2 | status=200 | duration=0.0ms
+2026-05-14 00:35:11 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/2 | status=200 | duration=0.0ms
+2026-05-14 00:35:11 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=10.98ms
+2026-05-14 00:35:11 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=0.0ms
+2026-05-14 00:35:17 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:17 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.77ms
+2026-05-14 00:35:17 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:17 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.66ms
+2026-05-14 00:35:18 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=8.64ms
+2026-05-14 00:35:18 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=5.72ms
+2026-05-14 00:35:20 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:20 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.98ms
+2026-05-14 00:35:20 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:20 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.19ms
+2026-05-14 00:35:21 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=0.0ms
+2026-05-14 00:35:21 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=3.06ms
+2026-05-14 00:35:41 | INFO     | exam_system | REQUEST | OPTIONS /api/answers/submit | status=200 | duration=2.13ms
+2026-05-14 00:35:41 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=422 | duration=1.27ms
+2026-05-14 00:35:44 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=422 | duration=6.97ms
+2026-05-14 00:35:46 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:46 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.89ms
+2026-05-14 00:35:46 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:46 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.83ms
+2026-05-14 00:35:47 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.05ms
+2026-05-14 00:35:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=12.91ms
+2026-05-14 00:35:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:47 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=6.97ms
+2026-05-14 00:35:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.12ms
+2026-05-14 00:35:51 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.27ms
+2026-05-14 00:35:51 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.57ms
+2026-05-14 00:35:52 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=5.64ms
+2026-05-14 00:35:52 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=6.06ms
+2026-05-14 00:35:53 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:53 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=10.61ms
+2026-05-14 00:35:53 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:53 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 00:35:55 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=7.51ms
+2026-05-14 00:35:55 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1 | status=200 | duration=2.02ms
+2026-05-14 00:35:57 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:57 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.77ms
+2026-05-14 00:35:57 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:35:57 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.93ms
+2026-05-14 00:35:58 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=3.57ms
+2026-05-14 00:35:58 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=7.45ms
+2026-05-14 00:36:04 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:04 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.95ms
+2026-05-14 00:36:04 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:04 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=1.51ms
+2026-05-14 00:36:13 | INFO     | exam_system | User logged in: ali
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=359.8ms
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=2.03ms
+2026-05-14 00:36:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.24ms
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.21ms
+2026-05-14 00:36:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=17.86ms
+2026-05-14 00:36:13 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=18.92ms
+2026-05-14 00:36:14 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:14 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=10.05ms
+2026-05-14 00:36:14 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:14 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.21ms
+2026-05-14 00:36:38 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:38 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.38ms
+2026-05-14 00:36:38 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:36:38 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 00:36:40 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/1/admin | status=200 | duration=0.0ms
+2026-05-14 00:36:40 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1/admin | status=200 | duration=6.92ms
+2026-05-14 00:36:49 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=13.42ms
+2026-05-14 00:36:49 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.1ms
+2026-05-14 00:37:05 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 00:37:05 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 00:37:05 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=0.0ms
+2026-05-14 00:37:05 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=4.57ms
+2026-05-14 00:37:09 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-14 00:37:09 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-14 00:37:09 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=10.17ms
+2026-05-14 00:37:09 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-14 00:37:14 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:37:14 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.24ms
+2026-05-14 00:37:14 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:37:14 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.08ms
+2026-05-14 00:37:43 | INFO     | exam_system | Exam created: 'English' by ali
+2026-05-14 00:37:43 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=23.5ms
+2026-05-14 00:37:43 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:37:43 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=13.68ms
+2026-05-14 00:37:45 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:37:45 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=21.48ms
+2026-05-14 00:37:45 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:37:45 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.7ms
+2026-05-14 00:37:48 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3/admin | status=200 | duration=0.0ms
+2026-05-14 00:37:48 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3/admin | status=200 | duration=0.0ms
+2026-05-14 00:38:07 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/ | status=200 | duration=0.0ms
+2026-05-14 00:38:07 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=6.32ms
+2026-05-14 00:38:12 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=6.29ms
+2026-05-14 00:44:12 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:44:12 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=10.96ms
+2026-05-14 00:45:07 | INFO     | exam_system | User logged in: ali
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=495.32ms
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=3.56ms
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=2.28ms
+2026-05-14 00:45:07 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=35.46ms
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=37.64ms
+2026-05-14 00:45:07 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.88ms
+2026-05-14 00:45:07 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.88ms
+2026-05-14 00:45:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:45:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.63ms
+2026-05-14 00:45:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:45:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=12.27ms
+2026-05-14 00:45:11 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3/admin | status=200 | duration=9.84ms
+2026-05-14 00:45:24 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=4.59ms
+2026-05-14 00:53:41 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-14 00:54:10 | INFO     | exam_system | User logged in: ali
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=401.51ms
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 00:54:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=18.99ms
+2026-05-14 00:54:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.18ms
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=31.82ms
+2026-05-14 00:54:10 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.21ms
+2026-05-14 00:54:11 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=12.14ms
+2026-05-14 00:54:11 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=8.88ms
+2026-05-14 00:54:12 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 00:54:12 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 00:54:12 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=13.28ms
+2026-05-14 00:54:12 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=10.11ms
+2026-05-14 00:54:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:54:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.13ms
+2026-05-14 00:54:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:54:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.12ms
+2026-05-14 00:54:15 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3/admin | status=200 | duration=0.0ms
+2026-05-14 00:54:15 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3/admin | status=200 | duration=9.03ms
+2026-05-14 00:54:28 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/ | status=200 | duration=7.14ms
+2026-05-14 00:54:28 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=8.39ms
+2026-05-14 00:55:14 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=422 | duration=2.98ms
+2026-05-14 00:57:57 | INFO     | exam_system | User logged in: ali
+2026-05-14 00:57:57 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=415.48ms
+2026-05-14 00:57:57 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:57:57 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.03ms
+2026-05-14 00:57:57 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=14.08ms
+2026-05-14 00:57:57 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:57:57 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.8ms
+2026-05-14 00:57:57 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.82ms
+2026-05-14 00:57:58 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=7.98ms
+2026-05-14 00:57:58 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=10.1ms
+2026-05-14 00:58:12 | INFO     | exam_system | User logged in: ali
+2026-05-14 00:58:12 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=353.26ms
+2026-05-14 00:58:12 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:58:12 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=0.0ms
+2026-05-14 00:58:12 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=13.27ms
+2026-05-14 00:58:12 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:58:12 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=0.0ms
+2026-05-14 00:58:12 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 00:58:14 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=7.36ms
+2026-05-14 00:58:14 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=0.0ms
+2026-05-14 00:58:22 | INFO     | exam_system | User logged in: ali
+2026-05-14 00:58:22 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=356.14ms
+2026-05-14 00:58:22 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:58:22 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.13ms
+2026-05-14 00:58:22 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=10.15ms
+2026-05-14 00:58:22 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:58:22 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.96ms
+2026-05-14 00:58:22 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=10.41ms
+2026-05-14 00:58:24 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:58:24 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.77ms
+2026-05-14 00:58:24 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 00:58:24 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 01:21:40 | INFO     | exam_system | REQUEST | GET / | status=200 | duration=1.01ms
+2026-05-14 01:28:39 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=0.0ms
+2026-05-14 01:28:40 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=42.19ms
+2026-05-14 01:32:13 | INFO     | exam_system | User logged in: ali
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=203.86ms
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=1.0ms
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 01:32:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.09ms
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.13ms
+2026-05-14 01:32:13 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.52ms
+2026-05-14 01:32:13 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.0ms
+2026-05-14 01:32:17 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.74ms
+2026-05-14 01:32:17 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.02ms
+2026-05-14 01:32:19 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:19 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.56ms
+2026-05-14 01:32:19 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:19 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.01ms
+2026-05-14 01:32:22 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3/admin | status=200 | duration=0.0ms
+2026-05-14 01:32:22 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3/admin | status=200 | duration=4.92ms
+2026-05-14 01:32:35 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/ | status=200 | duration=0.0ms
+2026-05-14 01:32:35 | INFO     | exam_system | Question added to exam 3 by ali
+2026-05-14 01:32:35 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=201 | duration=23.91ms
+2026-05-14 01:32:35 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3/admin | status=200 | duration=3.0ms
+2026-05-14 01:32:44 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:44 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.73ms
+2026-05-14 01:32:44 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:44 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.52ms
+2026-05-14 01:32:52 | INFO     | exam_system | Exam created: 'xxs' by ali
+2026-05-14 01:32:52 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=8.03ms
+2026-05-14 01:32:52 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:32:52 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.02ms
+2026-05-14 01:32:53 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 01:32:53 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 01:32:53 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.0ms
+2026-05-14 01:32:53 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.06ms
+2026-05-14 01:33:10 | INFO     | exam_system | User logged in: ali
+2026-05-14 01:33:10 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=207.67ms
+2026-05-14 01:33:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:33:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.01ms
+2026-05-14 01:33:10 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.52ms
+2026-05-14 01:33:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:33:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.51ms
+2026-05-14 01:33:10 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.05ms
+2026-05-14 01:33:12 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-14 01:33:12 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=1.01ms
+2026-05-14 01:33:12 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=3.5ms
+2026-05-14 01:33:12 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=2.5ms
+2026-05-14 01:33:17 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.37ms
+2026-05-14 01:33:17 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.26ms
+2026-05-14 01:33:19 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:33:19 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=14.12ms
+2026-05-14 01:33:19 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=12.58ms
+2026-05-14 01:33:19 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:33:19 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.51ms
+2026-05-14 01:33:19 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.02ms
+2026-05-14 01:33:24 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.11ms
+2026-05-14 01:33:24 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=2.03ms
+2026-05-14 01:34:39 | INFO     | exam_system | REQUEST | OPTIONS /api/auth/register | status=200 | duration=0.0ms
+2026-05-14 01:34:39 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=400 | duration=5.49ms
+2026-05-14 01:34:45 | INFO     | exam_system | New user registered: ahmedh role=RoleEnum.student
+2026-05-14 01:34:45 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=220.42ms
+2026-05-14 01:34:47 | INFO     | exam_system | User logged in: ahmedh
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=208.73ms
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | OPTIONS /api/results/my | status=200 | duration=0.0ms
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | OPTIONS /api/results/my | status=200 | duration=0.0ms
+2026-05-14 01:34:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=6.4ms
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.57ms
+2026-05-14 01:34:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=7.03ms
+2026-05-14 01:34:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.52ms
+2026-05-14 01:34:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:34:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.0ms
+2026-05-14 01:34:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:34:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.53ms
+2026-05-14 01:34:50 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.81ms
+2026-05-14 01:34:50 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.15ms
+2026-05-14 01:34:52 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:34:52 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.54ms
+2026-05-14 01:34:52 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:34:52 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.02ms
+2026-05-14 01:34:54 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3 | status=200 | duration=0.0ms
+2026-05-14 01:34:54 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3 | status=200 | duration=0.0ms
+2026-05-14 01:34:54 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=3.96ms
+2026-05-14 01:34:54 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=3.55ms
+2026-05-14 01:34:58 | INFO     | exam_system | REQUEST | OPTIONS /api/answers/submit | status=200 | duration=1.33ms
+2026-05-14 01:34:58 | INFO     | exam_system | Exam submitted: student=ahmedh exam=English score=1.0/1.0 passed=True
+2026-05-14 01:34:58 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=201 | duration=23.57ms
+2026-05-14 01:35:00 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:00 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.01ms
+2026-05-14 01:35:00 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:00 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.6ms
+2026-05-14 01:35:02 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.69ms
+2026-05-14 01:35:02 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.0ms
+2026-05-14 01:35:03 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:03 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.01ms
+2026-05-14 01:35:03 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:03 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.52ms
+2026-05-14 01:35:05 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/2 | status=200 | duration=0.0ms
+2026-05-14 01:35:05 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/2 | status=200 | duration=1.0ms
+2026-05-14 01:35:05 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=3.49ms
+2026-05-14 01:35:05 | INFO     | exam_system | REQUEST | GET /api/questions/exam/2 | status=200 | duration=3.38ms
+2026-05-14 01:35:08 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:08 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.01ms
+2026-05-14 01:35:08 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:08 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.02ms
+2026-05-14 01:35:09 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.01ms
+2026-05-14 01:35:09 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.01ms
+2026-05-14 01:35:11 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.01ms
+2026-05-14 01:35:11 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.01ms
+2026-05-14 01:35:11 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.52ms
+2026-05-14 01:35:11 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.18ms
+2026-05-14 01:35:13 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.65ms
+2026-05-14 01:35:13 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.0ms
+2026-05-14 01:35:14 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:14 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.62ms
+2026-05-14 01:35:14 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:35:14 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.83ms
+2026-05-14 01:37:08 | INFO     | exam_system | User logged in: ahmedh
+2026-05-14 01:37:08 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=209.52ms
+2026-05-14 01:37:08 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:08 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.98ms
+2026-05-14 01:37:08 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.0ms
+2026-05-14 01:37:08 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:08 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.57ms
+2026-05-14 01:37:08 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.0ms
+2026-05-14 01:37:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.12ms
+2026-05-14 01:37:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.02ms
+2026-05-14 01:37:10 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=3.0ms
+2026-05-14 01:37:10 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=3.01ms
+2026-05-14 01:37:13 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=400 | duration=3.5ms
+2026-05-14 01:37:17 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.01ms
+2026-05-14 01:37:17 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.07ms
+2026-05-14 01:37:19 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:19 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.5ms
+2026-05-14 01:37:19 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:19 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.52ms
+2026-05-14 01:37:20 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=5.1ms
+2026-05-14 01:37:20 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=2.0ms
+2026-05-14 01:37:23 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=400 | duration=3.84ms
+2026-05-14 01:37:25 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:25 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.56ms
+2026-05-14 01:37:25 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.02ms
+2026-05-14 01:37:25 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.52ms
+2026-05-14 01:37:25 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:25 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.53ms
+2026-05-14 01:37:45 | INFO     | exam_system | User logged in: ali
+2026-05-14 01:37:45 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=206.94ms
+2026-05-14 01:37:45 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:45 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.01ms
+2026-05-14 01:37:45 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.02ms
+2026-05-14 01:37:45 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:45 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.0ms
+2026-05-14 01:37:45 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.0ms
+2026-05-14 01:37:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.02ms
+2026-05-14 01:37:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:37:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.02ms
+2026-05-14 01:38:10 | INFO     | exam_system | Exam created: 'fvg g' by ali
+2026-05-14 01:38:10 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=12.24ms
+2026-05-14 01:38:10 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:38:10 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.24ms
+2026-05-14 01:38:12 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:38:12 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.15ms
+2026-05-14 01:38:12 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:38:12 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.0ms
+2026-05-14 01:38:15 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/4/admin | status=200 | duration=0.0ms
+2026-05-14 01:38:15 | INFO     | exam_system | REQUEST | GET /api/questions/exam/4/admin | status=200 | duration=3.47ms
+2026-05-14 01:38:28 | INFO     | exam_system | Question added to exam 4 by ali
+2026-05-14 01:38:28 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=201 | duration=15.68ms
+2026-05-14 01:38:28 | INFO     | exam_system | REQUEST | GET /api/questions/exam/4/admin | status=200 | duration=2.0ms
+2026-05-14 01:38:30 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.13ms
+2026-05-14 01:38:30 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.1ms
+2026-05-14 01:38:33 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.0ms
+2026-05-14 01:38:33 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.05ms
+2026-05-14 01:38:43 | INFO     | exam_system | REQUEST | OPTIONS /api/users/4 | status=200 | duration=0.0ms
+2026-05-14 01:38:43 | INFO     | exam_system | User 4 deleted by ali
+2026-05-14 01:38:43 | INFO     | exam_system | REQUEST | DELETE /api/users/4 | status=204 | duration=16.16ms
+2026-05-14 01:38:43 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=2.01ms
+2026-05-14 01:38:44 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=4.2ms
+2026-05-14 01:38:44 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=2.02ms
+2026-05-14 01:38:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:38:48 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.2ms
+2026-05-14 01:38:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.72ms
+2026-05-14 01:38:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 01:38:48 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.51ms
+2026-05-14 01:38:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.53ms
+2026-05-14 07:39:43 | WARNING  | exam_system | Redis not available, caching disabled: Timeout connecting to server
+2026-05-14 07:40:33 | INFO     | exam_system | User logged in: ali
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=223.42ms
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.82ms
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.0ms
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.0ms
+2026-05-14 07:40:33 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=33.35ms
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=33.35ms
+2026-05-14 07:40:33 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.56ms
+2026-05-14 07:40:33 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.56ms
+2026-05-14 07:40:35 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:35 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=1.98ms
+2026-05-14 07:40:35 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:35 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.54ms
+2026-05-14 07:40:35 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:35 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.01ms
+2026-05-14 07:40:35 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:35 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.56ms
+2026-05-14 07:40:37 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:37 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.02ms
+2026-05-14 07:40:37 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:37 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.1ms
+2026-05-14 07:40:39 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.36ms
+2026-05-14 07:40:39 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.0ms
+2026-05-14 07:40:41 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.0ms
+2026-05-14 07:40:41 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=1.0ms
+2026-05-14 07:40:41 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=1.62ms
+2026-05-14 07:40:41 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=2.5ms
+2026-05-14 07:40:42 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.51ms
+2026-05-14 07:40:42 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.0ms
+2026-05-14 07:40:42 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.21ms
+2026-05-14 07:40:42 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.01ms
+2026-05-14 07:40:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.52ms
+2026-05-14 07:40:47 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.86ms
+2026-05-14 07:40:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.04ms
+2026-05-14 07:40:47 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.44ms
+2026-05-14 07:40:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.74ms
+2026-05-14 07:40:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:40:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.87ms
+2026-05-14 07:41:00 | INFO     | exam_system | Exam created: 'cs' by ali
+2026-05-14 07:41:00 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=18.15ms
+2026-05-14 07:41:00 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:41:00 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.5ms
+2026-05-14 07:41:04 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:41:04 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.56ms
+2026-05-14 07:41:04 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:41:04 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.95ms
+2026-05-14 07:41:09 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/6/admin | status=200 | duration=0.0ms
+2026-05-14 07:41:09 | INFO     | exam_system | REQUEST | GET /api/questions/exam/6/admin | status=200 | duration=6.63ms
+2026-05-14 07:41:26 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/ | status=200 | duration=0.0ms
+2026-05-14 07:41:26 | INFO     | exam_system | Question added to exam 6 by ali
+2026-05-14 07:41:26 | INFO     | exam_system | REQUEST | POST /api/questions/ | status=201 | duration=20.6ms
+2026-05-14 07:41:26 | INFO     | exam_system | REQUEST | GET /api/questions/exam/6/admin | status=200 | duration=3.01ms
+2026-05-14 07:41:30 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.84ms
+2026-05-14 07:41:30 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.55ms
+2026-05-14 07:41:32 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.03ms
+2026-05-14 07:41:32 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.51ms
+2026-05-14 07:41:33 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=1.51ms
+2026-05-14 07:41:33 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=2.0ms
+2026-05-14 07:41:37 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:41:37 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.54ms
+2026-05-14 07:41:37 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:41:37 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.71ms
+2026-05-14 07:41:39 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.22ms
+2026-05-14 07:41:39 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=2.51ms
+2026-05-14 07:41:41 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=4.77ms
+2026-05-14 07:41:41 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.1ms
+2026-05-14 07:41:57 | WARNING  | exam_system | Failed login attempt for username=ahmed
+2026-05-14 07:41:57 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=210.36ms
+2026-05-14 07:42:01 | WARNING  | exam_system | Failed login attempt for username=ahmed
+2026-05-14 07:42:01 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=206.14ms
+2026-05-14 07:42:15 | INFO     | exam_system | REQUEST | OPTIONS /api/auth/register | status=200 | duration=0.0ms
+2026-05-14 07:42:15 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=400 | duration=13.83ms
+2026-05-14 07:42:21 | INFO     | exam_system | New user registered: ahmeddd role=RoleEnum.student
+2026-05-14 07:42:21 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=224.85ms
+2026-05-14 07:42:22 | INFO     | exam_system | User logged in: ahmeddd
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=211.72ms
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | OPTIONS /api/results/my | status=200 | duration=0.0ms
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | OPTIONS /api/results/my | status=200 | duration=1.29ms
+2026-05-14 07:42:22 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=6.02ms
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.54ms
+2026-05-14 07:42:22 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.52ms
+2026-05-14 07:42:22 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.02ms
+2026-05-14 07:42:24 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:24 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.13ms
+2026-05-14 07:42:24 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:24 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=1.56ms
+2026-05-14 07:42:25 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.51ms
+2026-05-14 07:42:25 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.0ms
+2026-05-14 07:42:26 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:26 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.5ms
+2026-05-14 07:42:26 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:26 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.02ms
+2026-05-14 07:42:28 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/6 | status=200 | duration=0.0ms
+2026-05-14 07:42:28 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/6 | status=200 | duration=1.0ms
+2026-05-14 07:42:28 | INFO     | exam_system | REQUEST | GET /api/questions/exam/6 | status=200 | duration=2.01ms
+2026-05-14 07:42:28 | INFO     | exam_system | REQUEST | GET /api/questions/exam/6 | status=200 | duration=3.02ms
+2026-05-14 07:42:31 | INFO     | exam_system | REQUEST | OPTIONS /api/answers/submit | status=200 | duration=0.0ms
+2026-05-14 07:42:31 | INFO     | exam_system | Exam submitted: student=ahmeddd exam=cs score=1.0/1.0 passed=True
+2026-05-14 07:42:31 | INFO     | exam_system | REQUEST | POST /api/answers/submit | status=201 | duration=12.61ms
+2026-05-14 07:42:32 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:32 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.03ms
+2026-05-14 07:42:32 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:32 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.56ms
+2026-05-14 07:42:34 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.05ms
+2026-05-14 07:42:34 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=0.99ms
+2026-05-14 07:42:36 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:36 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.16ms
+2026-05-14 07:42:36 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.32ms
+2026-05-14 07:42:36 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:36 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.25ms
+2026-05-14 07:42:36 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.26ms
+2026-05-14 07:42:42 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:42 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.75ms
+2026-05-14 07:42:42 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:42 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.51ms
+2026-05-14 07:42:42 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=2.61ms
+2026-05-14 07:42:42 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=3.03ms
+2026-05-14 07:42:43 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:43 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.51ms
+2026-05-14 07:42:43 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:43 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.54ms
+2026-05-14 07:42:45 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3 | status=200 | duration=0.0ms
+2026-05-14 07:42:45 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/3 | status=200 | duration=0.99ms
+2026-05-14 07:42:45 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=2.91ms
+2026-05-14 07:42:45 | INFO     | exam_system | REQUEST | GET /api/questions/exam/3 | status=200 | duration=2.51ms
+2026-05-14 07:42:50 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:50 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.56ms
+2026-05-14 07:42:50 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:50 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.02ms
+2026-05-14 07:42:51 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.51ms
+2026-05-14 07:42:51 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=4.19ms
+2026-05-14 07:42:51 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 07:42:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.51ms
+2026-05-14 07:42:51 | INFO     | exam_system | REQUEST | GET /api/results/my | status=200 | duration=1.84ms
+2026-05-14 05:05:43 | INFO     | exam_system | Redis connected successfully
+2026-05-14 05:06:10 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=0.85ms
+2026-05-14 05:06:10 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=33.96ms
+2026-05-14 05:07:58 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-14 05:07:58 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=22.97ms
+2026-05-14 08:09:31 | INFO     | exam_system | Redis connected successfully
+2026-05-14 05:09:32 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-14 05:09:32 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=4.84ms
+2026-05-14 05:09:37 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-14 05:09:37 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=8.1ms
+2026-05-14 05:09:50 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-14 05:09:50 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=4.32ms
+2026-05-14 05:10:28 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-14 05:10:28 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=5.23ms
+2026-05-14 05:10:39 | WARNING  | exam_system | Failed login attempt for username=ahmedd
+2026-05-14 05:10:39 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=5.98ms
+2026-05-14 05:10:58 | WARNING  | exam_system | Failed login attempt for username=ali
+2026-05-14 05:10:58 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=401 | duration=4.5ms
+2026-05-14 05:11:42 | INFO     | exam_system | REQUEST | OPTIONS /api/auth/register | status=200 | duration=0.7ms
+2026-05-14 05:11:42 | INFO     | exam_system | New user registered: ali role=RoleEnum.admin
+2026-05-14 05:11:42 | INFO     | exam_system | REQUEST | POST /api/auth/register | status=201 | duration=240.45ms
+2026-05-14 05:11:44 | INFO     | exam_system | User logged in: ali
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=220.85ms
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=0.29ms
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=1.45ms
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | OPTIONS /api/results/ | status=200 | duration=0.42ms
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | OPTIONS /api/exams/ | status=200 | duration=1.07ms
+2026-05-14 05:11:44 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=13.73ms
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=22.71ms
+2026-05-14 05:11:44 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.91ms
+2026-05-14 05:11:44 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.57ms
+2026-05-14 05:11:46 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:46 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.86ms
+2026-05-14 05:11:46 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:46 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.72ms
+2026-05-14 05:11:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.16ms
+2026-05-14 05:11:47 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:47 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.26ms
+2026-05-14 05:11:48 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.64ms
+2026-05-14 05:11:48 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.74ms
+2026-05-14 05:11:49 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:49 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.82ms
+2026-05-14 05:11:49 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:11:49 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.97ms
+2026-05-14 05:11:51 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=3.59ms
+2026-05-14 05:11:51 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.15ms
+2026-05-14 05:11:52 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.15ms
+2026-05-14 05:11:52 | INFO     | exam_system | REQUEST | OPTIONS /api/users/ | status=200 | duration=0.47ms
+2026-05-14 05:11:52 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=5.16ms
+2026-05-14 05:11:52 | INFO     | exam_system | REQUEST | GET /api/users/ | status=200 | duration=3.56ms
+2026-05-14 05:11:58 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.17ms
+2026-05-14 05:11:58 | INFO     | exam_system | REQUEST | OPTIONS /api/monitoring/dashboard | status=200 | duration=0.2ms
+2026-05-14 05:11:58 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=4.34ms
+2026-05-14 05:11:58 | INFO     | exam_system | REQUEST | GET /api/monitoring/dashboard | status=200 | duration=3.07ms
+2026-05-14 05:12:02 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.03ms
+2026-05-14 05:12:02 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:12:02 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=11.16ms
+2026-05-14 05:12:02 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=7.86ms
+2026-05-14 05:12:02 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:12:02 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.48ms
+2026-05-14 05:12:03 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:12:03 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=7.48ms
+2026-05-14 05:12:03 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:12:03 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=8.25ms
+2026-05-14 05:12:09 | INFO     | exam_system | Exam created: 'ssdd' by ali
+2026-05-14 05:12:09 | INFO     | exam_system | REQUEST | POST /api/exams/ | status=201 | duration=20.12ms
+2026-05-14 05:12:09 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:12:09 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.17ms
+2026-05-14 05:12:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.34ms
+2026-05-14 05:12:11 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.17ms
+2026-05-14 05:12:13 | INFO     | exam_system | REQUEST | OPTIONS /api/questions/exam/1/admin | status=200 | duration=0.21ms
+2026-05-14 05:12:13 | INFO     | exam_system | REQUEST | GET /api/questions/exam/1/admin | status=200 | duration=7.14ms
+2026-05-14 08:13:45 | INFO     | exam_system | REQUEST | GET /docs | status=200 | duration=2.01ms
+2026-05-14 08:13:45 | INFO     | exam_system | REQUEST | GET /openapi.json | status=200 | duration=96.01ms
+2026-05-14 05:15:20 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=8.12ms
+2026-05-14 05:15:20 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.53ms
+2026-05-14 05:15:21 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.7ms
+2026-05-14 05:15:21 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.35ms
+2026-05-14 05:15:21 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.23ms
+2026-05-14 05:15:21 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.71ms
+2026-05-14 05:15:22 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.99ms
+2026-05-14 05:15:22 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=8.43ms
+2026-05-14 05:15:22 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=5.84ms
+2026-05-14 05:15:22 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=4.51ms
+2026-05-14 05:15:25 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.74ms
+2026-05-14 05:15:25 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.36ms
+2026-05-14 08:18:23 | INFO     | exam_system | Redis connected successfully
+2026-05-14 05:18:48 | INFO     | exam_system | User logged in: ali
+2026-05-14 05:18:48 | INFO     | exam_system | REQUEST | POST /api/auth/login | status=200 | duration=217.61ms
+2026-05-14 05:18:48 | INFO     | exam_system | Fetched all exams (DB)
+2026-05-14 05:18:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=9.82ms
+2026-05-14 05:18:48 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=8.78ms
+2026-05-14 05:18:48 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.57ms
+2026-05-14 05:18:48 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.52ms
+2026-05-14 05:18:49 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.38ms
+2026-05-14 05:18:49 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=2.89ms
+2026-05-14 05:18:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.32ms
+2026-05-14 05:18:51 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=3.29ms
+2026-05-14 05:18:54 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.36ms
+2026-05-14 05:18:54 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=5.08ms
+2026-05-14 05:18:56 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=6.91ms
+2026-05-14 05:18:56 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=10.32ms
+2026-05-14 05:18:56 | INFO     | exam_system | REQUEST | GET /api/exams/ | status=200 | duration=4.01ms
+2026-05-14 05:18:56 | INFO     | exam_system | REQUEST | GET /api/results/ | status=200 | duration=6.22ms
